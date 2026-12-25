@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the one-line Wi-Fi router excuse entry to entry.txt."""
+"""Write the one-line Wi-Fi router excuse entry to entry.txt.
+
+The router frames dropping the call as rescue: it heard 'quick sync'
+and chose violence. Short, deadpan, punchline last.
+"""
 import os, sys
 ENTRY = "My router drops calls to save me from meetings—it heard 'quick sync' and chose violence."
 def main():
